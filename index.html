@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>StudyFlow</h1>
+    <p>Organize seus estudos, acompanhe seu progresso.</p>
+</header>
+
+<nav>
+    <a href="#inicio">Início</a>
+    <a href="#cadastro">Adicionar disciplina</a>
+    <a href="#disciplinas">Minhas disciplinas</a>
+</nav>
+
+<main>
+
+    <section id="inicio">
+        <h2>Meu painel de estudos</h2>
+
+        <p>Bem-vindo ao seu organizador acadêmico!</p>
+
+        <div>
+            <h3>Disciplinas</h3>
+            <p id="total-disciplinas">0</p>
+        </div>
+
+        <div>
+            <h3>Assuntos cadastrados</h3>
+            <p id="total-assuntos">0</p>
+        </div>
+
+        <div>
+            <h3>Assuntos concluídos</h3>
+            <p id="total-concluidos">0</p>
+        </div>
+        <div>
+    <h3>Progresso geral</h3>
+    <p id="progresso-geral">0%</p>
+        </div>
+    </section>
+
+    <section id="cadastro">
+        <h2>Adicionar disciplina</h2>
+
+        <form id="form-disciplina">
+
+            <label for="nome-disciplina">
+                Nome da disciplina:
+            </label>
+
+            <input
+                type="text"
+                id="nome-disciplina"
+                placeholder="Ex: Programação"
+                required
+            >
+
+            <button type="submit">
+                Adicionar disciplina
+    </section>
+
+    <section id="disciplinas">
+        <h2>Minhas disciplinas</h2>
+        <p id="mensagem-vazia">Você ainda não cadastrou nenhuma disciplina.</p>
+        <div id="lista-disciplinas">
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>StudyFlow - Organizador de Estudos</p>
+    <p>Desenvolvido por Yarlon Douglas - 04210540.</p>
+    <p>UNAMA - Parque Shopping</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+
+/* =================================
+   1. CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F3F5F9;
+    color: #243247;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   2. CABEÇALHO
+================================= */
+
+header {
+    background-color: #17243A;
+    color: white;
+    padding: 30px 8%;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #C5D0DF;
+}
+
+
+/* =================================
+   3. NAVEGAÇÃO
+================================= */
+
+nav {
+    background-color: #243957;
+    padding: 15px 8%;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #78B7F5;
+}
+
+
+/* =================================
+   4. CONTEÚDO PRINCIPAL
+================================= */
+
+main {
+    width: 84%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: #17243A;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+
+/* =================================
+   5. CARDS DO PAINEL
+================================= */
+
+#inicio > div {
+    display: inline-block;
+    vertical-align: top;
+    width: 23.5%;
+    margin: 15px 1% 0 0;
+    padding: 20px;
+    background-color: #F1F5FA;
+    border-radius: 10px;
+    border-left: 4px solid #315D9A;
+}
+
+#inicio > div h3 {
+    font-size: 15px;
+    color: #526174;
+}
+
+#inicio > div p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #315D9A;
+}
+
+
+/* =================================
+   6. FORMULÁRIOS
+================================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #D5DCE6;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #315D9A;
+    box-shadow: 0 0 0 3px rgba(49, 93, 154, 0.12);
+}
+
+
+/* =================================
+   7. BOTÕES
+================================= */
+
+button {
+    background-color: #315D9A;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #244875;
+}
+
+
+/* =================================
+   8. ÁREA DAS DISCIPLINAS
+================================= */
+
+.card-disciplina {
+    background-color: #F1F5FA;
+    border-left: 4px solid #315D9A;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.card-disciplina h3 {
+    color: #17243A;
+    margin-bottom: 5px;
+}
+
+progress {
+    width: 100%;
+    height: 14px;
+    margin: 10px 0 15px;
+    accent-color: #315D9A;
+}
+
+.card-disciplina ul {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.assunto {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: white;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    border-left: 4px solid #C5D0DF;
+}
+
+.assunto span { flex: 1; }
+.assunto.andamento { border-left-color: #E0A100; }
+.assunto.concluido { border-left-color: #2E9E5B; }
+.assunto.concluido span { text-decoration: line-through; color: #778397; }
+
+.card-disciplina form { max-width: none; margin-bottom: 15px; }
+.assunto select { padding: 6px; border-radius: 6px; border: 1px solid #D5DCE6; }
+
+#lista-disciplinas {
+    margin-top: 15px;
+}
+
+#lista-disciplinas > p {
+    color: #778397;
+}
+
+
+/* =================================
+   9. RODAPÉ
+================================= */
+
+footer {
+    background-color: #17243A;
+    color: #C5D0DF;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+
+/* =================================
+   10. RESPONSIVIDADE
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 25px 6%;
+    }
+
+    nav {
+        padding: 15px 6%;
+        gap: 15px;
+    }
+
+    main {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    #inicio > div {
+        display: block;
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    section h2 {
+        font-size: 19px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    input {
+        width: 100%;
+    }
+}
