@@ -162,6 +162,15 @@ button:hover {
     background-color: #244875;
 }
 
+.assunto button,
+.card-disciplina > button {
+    background-color: #C0392B;
+}
+
+.assunto button:hover,
+.card-disciplina > button:hover {
+    background-color: #962D22;
+}
 
 /* =================================
    8. ÁREA DAS DISCIPLINAS
