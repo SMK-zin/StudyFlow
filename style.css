@@ -36,6 +36,20 @@ header p {
     color: #C5D0DF;
 }
 
+#logo {
+    height: 110px;
+    width: auto;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
 
 /* =================================
    3. NAVEGAÇÃO
@@ -264,6 +278,9 @@ footer {
         margin: 25px auto;
     }
 
+    #logo {
+    height: 80px;
+}
     #inicio > div {
         display: block;
         width: 100%;
